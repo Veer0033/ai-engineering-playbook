@@ -1,0 +1,14 @@
+{
+  "config": {
+    "default": true,
+    // Tables and long links make a line-length limit more noise than help.
+    "MD013": false,
+    // Templates deliberately use angle-bracket placeholders and HTML comments.
+    "MD033": false,
+    // Templates meant to be pasted into other files (PR template) start at level 2 on purpose.
+    "MD041": false,
+    // Pure whitespace style for table pipes. Tables here are written for readability in source and rendered view.
+    "MD060": false
+  },
+  "ignores": ["node_modules"]
+}
