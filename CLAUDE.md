@@ -28,5 +28,5 @@ A documentation repository. Quality here means accuracy and honesty about eviden
 
 ## Out of bounds
 
-- Do not add a `LICENSE` or publish anything without the owner's explicit approval.
+- Do not publish anything without the owner's explicit approval. The repository is MIT licensed (see `LICENSE`); do not change it.
 - Do not edit `.github/workflows/` unless the task is about CI.

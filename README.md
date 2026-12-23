@@ -81,3 +81,7 @@ data policy and collect a baseline *before* anyone installs anything, and put a 
 
 Issues and pull requests are welcome, especially failure-catalog entries with evidence. Read [CLAUDE.md](CLAUDE.md) for
 the rules of this repository.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
